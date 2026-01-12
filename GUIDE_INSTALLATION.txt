@@ -1,0 +1,135 @@
+﻿═
+                                                                          
+         MA BANQUE - GUIDE D'INSTALLATION RAPIDE                      
+                     Version 2.0 Professionnelle                          
+                                                                          
+═
+
+ ÉTAPES D'INSTALLATION (5 MINUTES CHRONO !) 
+
+
+ ÉTAPE 1 : DÉMARRER XAMPP                                                
+
+
+1. Ouvrez XAMPP Control Panel
+2. Cliquez sur "Start" pour Apache
+3. Cliquez sur "Start" pour MySQL
+4. Les deux modules doivent être en VERT
+
+
+ ÉTAPE 2 : IMPORTER LA BASE DE DONNÉES                                   
+─
+
+1. Ouvrez votre navigateur
+2. Allez sur : http://localhost/phpmyadmin
+3. Cliquez sur "Importer" dans le menu
+4. Cliquez sur "Choisir un fichier"
+5. Sélectionnez : mabanque_complete.sql
+6. Cliquez sur "Exécuter" en bas de la page
+7. Attendez le message : "Importation réussie"
+
+
+ ÉTAPE 3 : ACCÉDER À L'APPLICATION                                       
+
+
+Ouvrez dans votre navigateur :
+ http://localhost/mabanque-master/mabanque-master/index.php
+
+
+ ÉTAPE 4 : SE CONNECTER                                                  
+
+
+ COMPTE CLIENT DE TEST :
+   Email    : jean.martin@email.com
+   Password : password
+   
+ COMPTE ADMINISTRATEUR :
+   Email    : admin@mabanque.fr
+   Password : password
+
+
+
+ FONCTIONNALITÉS DISPONIBLES :
+
+Pour les CLIENTS :
+  Gestion des comptes (Courant, Épargne, Jeune, Pro)
+  Virements instantanés
+  Historique des transactions
+  Gestion des bénéficiaires
+  Dashboard moderne
+  Notifications en temps réel
+
+Pour les ADMINISTRATEURS :
+  Gestion des utilisateurs
+  Gestion de tous les comptes
+  Statistiques complètes
+  Audit et logs
+  Configuration système
+
+
+
+ DESIGN PROFESSIONNEL :
+
+ Couleurs corporates (bleu marine, or, blanc)
+ Illustrations de familles SVG
+ Interface responsive (PC, tablette, mobile)
+ Animations fluides
+ Icônes Font Awesome modernes
+
+
+
+ SÉCURITÉ :
+
+ Mots de passe cryptés (bcrypt)
+ Protection CSRF
+ Sessions sécurisées
+ Validation des données
+ Protection XSS et SQL Injection
+ Logs d'audit complets
+
+
+
+ PROBLÈMES COURANTS ?
+
+1 "Erreur de connexion à la base de données"
+    Vérifiez que MySQL est démarré dans XAMPP
+    Vérifiez que la base 'mabanque' existe
+
+2 "Page blanche"
+    Vérifiez les logs Apache dans xampp/apache/logs/error.log
+    Vérifiez que PHP 8.0+ est installé
+
+3 "Les sessions ne fonctionnent pas"
+    Vérifiez les permissions du dossier tmp de PHP
+    Redémarrez Apache
+
+
+
+ FICHIERS IMPORTANTS :
+
+mabanque_complete.sql       Base de données complète avec données de test
+index.php                   Page d'accueil professionnelle
+page de connexion.php       Page de connexion
+page acces client.php       Dashboard client
+page acces admin.php        Dashboard admin
+config.php                  Configuration (DB, sécurité)
+README.md                   Documentation complète
+
+
+
+ CONSEILS :
+
+ Utilisez Chrome ou Firefox pour une meilleure expérience
+ Testez d'abord avec le compte client jean.martin@email.com
+ Explorez toutes les fonctionnalités (virements, comptes, etc.)
+ Consultez les transactions pour voir l'historique
+ Le mot de passe de TOUS les comptes de test est : password
+
+
+
+ PROFITEZ DE VOTRE BANQUE EN LIGNE PROFESSIONNELLE ! 
+
+Support : support@mabanque.fr
+Documentation : Voir README.md
+
+
